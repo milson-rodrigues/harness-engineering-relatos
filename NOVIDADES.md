@@ -1,10 +1,12 @@
 # Novidades
 
-O que mudou e o que foi corrigido em cada versão do Harness Engineering. A versão aparece em **Ajuda › Sobre o Harness Engineering**.
+O que mudou e o que foi corrigido em cada versão do Harness Engineering. A versão aparece em **Ajuda › Sobre o Harness Engineering** e em todo relato: cada relato ganha sozinho a etiqueta «versão AAAA.MM.DD» da versão em que foi feito.
 
 ---
 
 ## 2026.11.16 · 483888f
+
+Relatos desta versão: [etiqueta «versão 2026.11.16»](https://github.com/milson-rodrigues/harness-engineering-relatos/issues?q=label%3A%22vers%C3%A3o+2026.11.16%22). Cada item corrigido traz o número do relato quando houver (ex.: «#12»).
 
 ### Novo
 - **Topo no estilo do VS Code:** os menus na barra de título e, embaixo, as abas dos projetos. A janela não tem mais a moldura do Windows.

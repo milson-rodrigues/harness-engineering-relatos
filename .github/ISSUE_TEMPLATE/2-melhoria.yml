@@ -11,6 +11,8 @@ body:
     attributes:
       label: Versão do app
       placeholder: "2026.11.16 · 483888f"
+    validations:
+      required: true
   - type: dropdown
     id: area
     attributes:

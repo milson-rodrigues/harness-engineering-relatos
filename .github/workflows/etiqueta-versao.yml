@@ -1,0 +1,36 @@
+name: Etiqueta de versão
+
+# Lê o campo «Versão do app» do relato e põe a etiqueta «versão AAAA.MM.DD».
+# O texto do relato é tratado como DADO: lido pelo JavaScript, nunca interpolado em comando de shell.
+on:
+  issues:
+    types: [opened, edited]
+
+permissions:
+  issues: write
+
+jobs:
+  etiqueta:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/github-script@v7
+        with:
+          script: |
+            const corpo = context.payload.issue.body || "";
+            const m = corpo.match(/###\s*Versão do app\s*\n+\s*(\d{4}\.\d{2}\.\d{2})\b/);
+            if (!m) return;
+            const nome = `versão ${m[1]}`;
+            const { owner, repo } = context.repo;
+            try {
+              await github.rest.issues.getLabel({ owner, repo, name: nome });
+            } catch {
+              await github.rest.issues.createLabel({ owner, repo, name: nome, color: "bfdadc", description: "Relatado nesta versão do app" });
+            }
+            const atuais = (context.payload.issue.labels || []).map((l) => l.name);
+            const velhas = atuais.filter((n) => n.startsWith("versão ") && n !== nome);
+            for (const v of velhas) {
+              await github.rest.issues.removeLabel({ owner, repo, issue_number: context.payload.issue.number, name: v }).catch(() => {});
+            }
+            if (!atuais.includes(nome)) {
+              await github.rest.issues.addLabels({ owner, repo, issue_number: context.payload.issue.number, labels: [nome] });
+            }
