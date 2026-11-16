@@ -1,14 +1,19 @@
 # Novidades
 
-O que mudou e o que foi corrigido em cada versão do Harness Engineering. A versão aparece em **Ajuda › Sobre o Harness Engineering** e em todo relato: cada relato ganha sozinho a etiqueta «versão AAAA.MM.DD» da versão em que foi feito.
+O que mudou e o que foi corrigido em cada versão do Harness Engineering. A versão aparece em **Ajuda › Sobre o Harness Engineering** e em todo relato: cada relato ganha sozinho a etiqueta «versão X.Y.Z» da versão em que foi feito.
+
+Como ler o número **X.Y.Z**:
+- **X**: mudança grande, que pode mudar o jeito de usar.
+- **Y**: novidades (melhorias).
+- **Z**: só correções.
 
 ---
 
-## 2026.11.16 · 483888f
+## Versão 1.0.0 · 16/11/2026
 
-Relatos desta versão: [etiqueta «versão 2026.11.16»](https://github.com/milson-rodrigues/harness-engineering-relatos/issues?q=label%3A%22vers%C3%A3o+2026.11.16%22). Cada item corrigido traz o número do relato quando houver (ex.: «#12»).
+Relatos desta versão: [etiqueta «versão 1.0.0»](https://github.com/milson-rodrigues/harness-engineering-relatos/issues?q=label%3A%22vers%C3%A3o+1.0.0%22). Cada item corrigido traz o número do relato quando houver (ex.: «#12»).
 
-### Novo
+### Melhorias
 - **Topo no estilo do VS Code:** os menus na barra de título e, embaixo, as abas dos projetos. A janela não tem mais a moldura do Windows.
 - **Menus organizados:** Arquivo, Configurações, Terminal, Ferramentas e Preferências, com atalhos à direita e a busca de comandos (Ctrl+Shift+P).
 - **«Projeto» no lugar de «workspace»** em todos os textos.
@@ -20,7 +25,7 @@ Relatos desta versão: [etiqueta «versão 2026.11.16»](https://github.com/mils
 - **Ícone novo do orquestrador**, com a borda dourada, e **bolinhas de estado** iguais em todo lugar (verde rodando, laranja esperando você, cinza inativo, vermelho parado).
 - **Ordenar os modelos** pelas setas, e o botão **«Recolher/Abrir todas»** nas tarefas.
 
-### Corrigido
+### Correções de defeitos
 - A área de escrever do terminal ficava cortada embaixo.
 - O botão de fechar o terminal sumia em colunas estreitas.
 - «Expandir terminal» não ocupava a área toda.

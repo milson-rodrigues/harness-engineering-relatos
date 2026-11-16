@@ -1,6 +1,6 @@
 name: Etiqueta de versão
 
-# Lê o campo «Versão do app» do relato e põe a etiqueta «versão AAAA.MM.DD».
+# Lê o campo «Versão do app» do relato e põe a etiqueta «versão X.Y.Z».
 # O texto do relato é tratado como DADO: lido pelo JavaScript, nunca interpolado em comando de shell.
 on:
   issues:
@@ -17,7 +17,7 @@ jobs:
         with:
           script: |
             const corpo = context.payload.issue.body || "";
-            const m = corpo.match(/###\s*Versão do app\s*\n+\s*(\d{4}\.\d{2}\.\d{2})\b/);
+            const m = corpo.match(/###\s*Versão do app\s*\n+\s*v?(\d{1,3}\.\d{1,3}\.\d{1,4})\b/);
             if (!m) return;
             const nome = `versão ${m[1]}`;
             const { owner, repo } = context.repo;
