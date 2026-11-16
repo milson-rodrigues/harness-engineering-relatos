@@ -1,0 +1,94 @@
+name: "🐞 Algo não funciona"
+description: "Relate um defeito do Harness Engineering. O app pode preencher boa parte para você."
+title: "[Defeito] "
+labels: ["defeito", "triagem"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Obrigado por relatar! **Não cole senhas, chaves de API, tokens nem dados pessoais.**
+        Se você abriu este formulário pelo app (Ajuda › Reportar problema…), ele já veio preenchido e com esses dados escondidos — confira antes de enviar.
+        Antes, veja se já está em [Problemas conhecidos](../blob/main/PROBLEMAS-CONHECIDOS.md).
+  - type: input
+    id: versao
+    attributes:
+      label: Versão do app
+      description: "Ajuda › Sobre o Harness Engineering (ex.: 2026.11.16 · 483888f)."
+      placeholder: "2026.11.16 · 483888f"
+    validations:
+      required: true
+  - type: input
+    id: sistema
+    attributes:
+      label: Sistema
+      placeholder: "Windows 11"
+    validations:
+      required: true
+  - type: input
+    id: ias
+    attributes:
+      label: IAs envolvidas
+      description: "Só os nomes (ex.: Claude Code, Codex). Nada de conta ou e-mail."
+      placeholder: "Claude Code"
+  - type: dropdown
+    id: area
+    attributes:
+      label: Onde acontece
+      options:
+        - Terminais e grade
+        - Orquestrador e ajudantes
+        - Início
+        - Mapa
+        - Menus e barra do topo
+        - Configurações (Minhas IAs, contas, limites)
+        - Ferramentas (Harness, Decisões, Memória, Times)
+        - Skills e agentes
+        - Voz, imagens e vídeos
+        - Login e licença de teste
+        - Atualizar e reiniciar
+        - Outro
+    validations:
+      required: true
+  - type: textarea
+    id: acontece
+    attributes:
+      label: O que acontece
+      placeholder: "Descreva o que deu errado."
+    validations:
+      required: true
+  - type: textarea
+    id: esperado
+    attributes:
+      label: O que você esperava
+    validations:
+      required: true
+  - type: textarea
+    id: passos
+    attributes:
+      label: Passos para repetir
+      placeholder: |
+        1. Abri…
+        2. Cliquei em…
+        3. Apareceu…
+  - type: dropdown
+    id: frequencia
+    attributes:
+      label: Com que frequência
+      options:
+        - Sempre
+        - Às vezes
+        - Só uma vez
+  - type: textarea
+    id: evidencia
+    attributes:
+      label: Evidência (opcional)
+      description: "Prints ajudam muito. Arraste a imagem para cá. O app esconde senhas e chaves do texto que ele preenche."
+  - type: checkboxes
+    id: confirmacoes
+    attributes:
+      label: Confirmações
+      options:
+        - label: "Conferi que o texto não tem senha, chave de API, token ou dado pessoal."
+          required: true
+        - label: "Procurei em Problemas conhecidos e nos relatos abertos."
+          required: false

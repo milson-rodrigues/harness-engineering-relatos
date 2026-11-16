@@ -1,0 +1,46 @@
+name: "✨ Ideia de melhoria"
+description: "Sugira algo novo ou um jeito melhor de fazer."
+title: "[Melhoria] "
+labels: ["melhoria", "triagem"]
+body:
+  - type: markdown
+    attributes:
+      value: "Boas ideias começam pelo problema. Conte o que te atrapalha hoje. **Não cole senhas, chaves nem dados pessoais.**"
+  - type: input
+    id: versao
+    attributes:
+      label: Versão do app
+      placeholder: "2026.11.16 · 483888f"
+  - type: dropdown
+    id: area
+    attributes:
+      label: Onde
+      options:
+        - Terminais e grade
+        - Orquestrador e ajudantes
+        - Início
+        - Mapa
+        - Menus e barra do topo
+        - Configurações
+        - Ferramentas (Harness, Decisões, Memória, Times)
+        - Skills e agentes
+        - Voz, imagens e vídeos
+        - Outro
+    validations:
+      required: true
+  - type: textarea
+    id: problema
+    attributes:
+      label: O que te atrapalha hoje
+    validations:
+      required: true
+  - type: textarea
+    id: ideia
+    attributes:
+      label: Como você imagina que poderia ser
+    validations:
+      required: true
+  - type: textarea
+    id: exemplo
+    attributes:
+      label: Exemplo de outro app que faz isso bem (opcional)

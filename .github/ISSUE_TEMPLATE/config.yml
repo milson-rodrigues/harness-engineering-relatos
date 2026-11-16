@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: "📋 Problemas conhecidos"
+    url: https://github.com/milson-rodrigues/harness-engineering-relatos/blob/main/PROBLEMAS-CONHECIDOS.md
+    about: "O que já sabemos e estamos corrigindo. Veja antes de relatar."
+  - name: "🆕 Novidades de cada versão"
+    url: https://github.com/milson-rodrigues/harness-engineering-relatos/blob/main/NOVIDADES.md
+    about: "O que mudou e o que foi corrigido."
