@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <!-- Retorno do link de convite. Os hashes valem para o texto exato dos blocos de estilo e de script: mudou um deles, recalcule o sha256. -->
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-Csc2Wx0RNlnKz3szwOzc/L1swFRtNALpxl8DvOtyRL8='; style-src 'sha256-hRuqxO63WrQXV3zdWoEQgDajoj9Lkwo4UGZIwuGWcgA='; base-uri 'none'; form-action 'none'">
+  <meta name="referrer" content="no-referrer">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>Harness Engineering — convite</title>
+  <style>
+    body { font-family: system-ui, sans-serif; line-height: 1.6; max-width: 32rem; margin: 3rem auto; padding: 0 1rem; color: #1f2937; background: #fff; }
+    h1 { font-size: 1.4rem; }
+    a { color: #1d4ed8; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Harness Engineering</h1>
+    <section id="ok">
+      <p>Abra o app, digite o seu e-mail e peça o código de 6 números.</p>
+      <p>Se o app não enviar o código, o link pode ter vencido: peça um convite novo a quem te convidou.</p>
+    </section>
+    <section id="erro" hidden>
+      <p><strong>O link venceu, peça um convite novo.</strong></p>
+      <p>Fale com quem te convidou para o teste.</p>
+    </section>
+    <p>Ainda não tem o app? <a href="https://github.com/milson-rodrigues/harness-engineering-relatos/releases/latest" rel="noreferrer">Baixar o Harness Engineering</a>.</p>
+  </main>
+  <script>(function () {
+  var partes = [new URLSearchParams(location.search), new URLSearchParams(location.hash.slice(1))];
+  if (location.search || location.hash) history.replaceState(null, '', location.pathname);
+  if (partes.some(function (p) { return p.has('error') || p.has('error_code'); })) {
+    document.getElementById('ok').hidden = true;
+    document.getElementById('erro').hidden = false;
+  }
+})();</script>
+</body>
+</html>
