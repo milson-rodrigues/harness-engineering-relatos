@@ -3,8 +3,20 @@
 <head>
   <meta charset="UTF-8">
   <!-- Retorno do link de convite. Os hashes valem para o texto exato dos blocos de estilo e de script: mudou um deles, recalcule o sha256. -->
-  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-Csc2Wx0RNlnKz3szwOzc/L1swFRtNALpxl8DvOtyRL8='; style-src 'sha256-hRuqxO63WrQXV3zdWoEQgDajoj9Lkwo4UGZIwuGWcgA='; base-uri 'none'; form-action 'none'">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-hJO4OzCUbKmNQjp1KIb/RUm5PmrcBn0hjPg0oW7G6ak='; style-src 'sha256-hRuqxO63WrQXV3zdWoEQgDajoj9Lkwo4UGZIwuGWcgA='; base-uri 'none'; form-action 'none'">
   <meta name="referrer" content="no-referrer">
+  <!-- Primeiro de tudo: o endereço pode trazer o acesso do convite. Só se guarda "teve erro?" (sim/não) e o endereço é limpo antes de a página aparecer. -->
+  <script>(function () {
+  var erro = [location.search, location.hash.slice(1)].some(function (texto) {
+    var p = new URLSearchParams(texto);
+    return p.has('error') || p.has('error_code');
+  });
+  if (location.search || location.hash) history.replaceState(null, '', location.pathname);
+  if (erro) document.addEventListener('DOMContentLoaded', function () {
+    document.getElementById('ok').hidden = true;
+    document.getElementById('erro').hidden = false;
+  });
+})();</script>
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="robots" content="noindex">
   <title>Harness Engineering — convite</title>
@@ -27,13 +39,5 @@
     </section>
     <p>Ainda não tem o app? <a href="https://github.com/milson-rodrigues/harness-engineering-relatos/releases/latest" rel="noreferrer">Baixar o Harness Engineering</a>.</p>
   </main>
-  <script>(function () {
-  var partes = [new URLSearchParams(location.search), new URLSearchParams(location.hash.slice(1))];
-  if (location.search || location.hash) history.replaceState(null, '', location.pathname);
-  if (partes.some(function (p) { return p.has('error') || p.has('error_code'); })) {
-    document.getElementById('ok').hidden = true;
-    document.getElementById('erro').hidden = false;
-  }
-})();</script>
 </body>
 </html>
