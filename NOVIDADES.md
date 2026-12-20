@@ -91,7 +91,7 @@ Relatos desta versão: [etiqueta «versão 1.0.0»](https://github.com/milson-ro
 - O painel «Nuvem e CLIs» cortava os últimos modelos em janelas pequenas.
 - O orquestrador não ficava sabendo quando você fechava um ajudante.
 - Não dava para renomear a conta principal.
-- «Migrar sessão» podia copiar uma conversa menor por cima de uma maior.
+- «Migrar sessão» podia gravar uma conversa menor por cima de uma maior.
 - A trilha no alto das telas não batia com o menu.
 - A descrição das seções aparecia longe do título.
 
