@@ -9,6 +9,64 @@ Como ler o número **X.Y.Z**:
 
 ---
 
+## Versão 1.0.11 · 19/12/2026
+
+Relatos desta versão: [etiqueta «versão 1.0.11»](https://github.com/milson-rodrigues/harness-engineering-relatos/issues?q=label%3A%22vers%C3%A3o+1.0.11%22). Instaladores na [página da versão](https://github.com/milson-rodrigues/harness-engineering-relatos/releases/tag/v1.0.11).
+
+### Atualização automática
+- O app procura versão nova ao abrir e a cada hora, e baixa sozinho sem atrapalhar o seu trabalho.
+- Aparece o aviso «Versão nova pronta»; só instala quando você clica em «Reiniciar agora».
+- Se houver terminais abertos, o aviso diz quantos são, quantos voltam sozinhos e onde retomar os outros.
+- Antes de instalar, o app confere que o arquivo é o mesmo que foi publicado e que a publicação é autêntica.
+- Em Preferências › Atualizações e Privacidades há a chave «Atualizar sozinho» e o botão «Procurar agora».
+
+### Conversa e terminal
+- A mensagem que sumia depois do Enter agora volta à fila, com o aviso «mensagem voltou à fila».
+- Esc, Ctrl+W, Delete e Ctrl+K antes do Enter não prendem mais a mensagem na caixa.
+- Pedidos de uma linha, até 600 caracteres, são escritos direto no terminal quando cabem na caixa.
+- Ctrl+C volta a parar a IA que está trabalhando, mesmo em janela estreita.
+- Comando rodando em segundo plano continua aparecendo como «trabalhando».
+- Fechar um terminal não deixa mais processos sobrando na memória nem causa o erro «write EOF».
+- Esc depois de abrir um arquivo pela árvore de Arquivos volta para a tela, o terminal e o modo em que você estava.
+- A troca do Terminal para a Conversa ficou rápida (antes levava cerca de 12 segundos).
+- A caixa de pergunta da IA abre no modo Conversa, uma pergunta de cada vez.
+
+### Ajudantes e orquestrador
+- Terminal que você parou só é destravado por você; tarefa nova fica na fila e o app avisa «parado por você».
+- O ajudante que entregou fecha sozinho, e fica aberto se você começou a escrever nele.
+- Todo ajudante já nasce com persona, skills e contexto da tarefa, em qualquer IA.
+- Quando o ajudante abre com uma lista de skills, as outras ficam bloqueadas; onde não dá, o app avisa.
+- Reabrir depois de uma queda não estoura a memória: sobe só o orquestrador e oferece os ajudantes um a um.
+- O texto de «papel» do ajudante e os pedidos enviados a ele não viram mais comando no computador.
+
+### Telas e ferramentas
+- Telas novas: Início, Ferramentas, Decisões, Memória, Agentes e skills.
+- Na «Última sessão», um botão retoma cada conversa; arquivos `.md` abrem num leitor formatado.
+- «Agora não» tira o aviso da última sessão de todos os lugares, inclusive o botão «Abrir N terminais novos».
+- Se a pasta de um trabalho sumiu, o app avisa com clareza e não reabre a conversa em outra pasta.
+- Navegador do app com menu «…» e senhas escondidas da IA.
+- Correções no ditado por voz.
+
+### Contas e uso
+- Uso e Custos mostra quem cobra cada gasto, o que sai do seu bolso e o valor de tabela, sempre com os tokens ao lado.
+- Minhas IAs ganhou anéis de uso, % disponível e botão de reset.
+- O «usar até %» e o cadeado valem em toda abertura em que o app escolhe a conta.
+- O teto em dólar do OpenRouter passa a contar o gasto e a barrar.
+- O aviso falso de «erro de login, saldo ou pedido recusado» não aparece mais em terminal que trabalha normalmente.
+- Quando a IA bate no limite, o app espera sem digitar na tela de escolha.
+
+### Segurança
+- Na tela de entrada, a mensagem é sempre a mesma e não revela se um e-mail está cadastrado.
+- Os instaladores são conferidos por assinatura antes de qualquer atualização.
+
+Esta versão reúne 341 commits (296 sem contar as junções) desde a 1.0.10.
+
+### Problemas conhecidos
+- O instalador para macOS fica para a próxima versão.
+- O rascunho da caixa pode se perder ao alternar entre Terminal e Conversa; envie a mensagem antes de trocar. Conserto previsto na 1.0.12.
+
+---
+
 ## Versão 1.0.0 · 16/11/2026
 
 Relatos desta versão: [etiqueta «versão 1.0.0»](https://github.com/milson-rodrigues/harness-engineering-relatos/issues?q=label%3A%22vers%C3%A3o+1.0.0%22). Cada item corrigido traz o número do relato quando houver (ex.: «#12»).
