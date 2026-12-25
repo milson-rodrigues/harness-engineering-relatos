@@ -9,6 +9,58 @@ Como ler o número **X.Y.Z**:
 
 ---
 
+## Versão 1.0.12 · 25/12/2026
+
+Relatos desta versão: [etiqueta «versão 1.0.12»](https://github.com/milson-rodrigues/harness-engineering-relatos/issues?q=label%3A%22vers%C3%A3o+1.0.12%22). Instaladores na [página da versão](https://github.com/milson-rodrigues/harness-engineering-relatos/releases/tag/v1.0.12).
+
+Por enquanto só há instalador para Windows 64 bits. O de Linux ainda está em teste e entra quando passar; o de macOS fica para a próxima versão; o de Windows 32 bits não foi gerado nesta versão.
+
+### Abrir e fechar
+- Ao abrir o app, nada volta sozinho: você escolhe o que trazer, inclusive os ajudantes. Quem volta espera seu «Retomar», uma mensagem sua ou um pedido do orquestrador.
+- Orquestrador do Claude com conversa grande pode voltar numa conversa nova, com um resumo. A antiga continua guardada.
+- Fechar o app pede confirmação e mostra quantos terminais estão trabalhando.
+
+### Conversa
+- A pergunta do Claude aparece mesmo quando ele pede outra ação junto.
+- Enter envia a resposta; Shift+Enter quebra a linha.
+- Projeto com pergunta esperando fica laranja na barra de cima.
+- Recado preso avisa em qual terminal responder.
+- Mensagem na fila pode ser editada.
+
+### Contas e modelos
+- O app recusa pedido de IA para guardar, trocar ou apagar senhas e chaves: só pela tela.
+- Entraram Opus 5.6, Sonnet 5.6 e Fable 5.2.
+- Minhas IAs mostra o consumo ou o que resta.
+- Instalar uma IA pede confirmação e explica a falha.
+- No Claude, trocar o modelo espera a resposta terminar.
+
+### Ajudantes
+- Quem volta mantém papel e skills.
+- Orquestrador e ajudantes abrem sem suas conexões (Notion, Google…); o ajudante recebe as que o pedido citar. No Cursor e no Gemini, algumas continuam.
+- Importar do GitHub copia só o que você marcar.
+
+### Telas e desempenho
+- Listas mais rápidas, e terminal fechado libera a memória.
+- Só há temas Escuro e Claro; o cursor não pisca mais.
+
+### O que ainda pode acontecer
+- Ao atualizar, o aviso diz que os terminais voltam sozinhos, mas eles ficam em «Última sessão», esperando você. O app pode reabrir atrás das outras janelas: procure na barra de tarefas.
+- Não escreva senha ou chave num pedido: ela pode aparecer no nome da tarefa e no histórico. Confira o arquivo de diagnóstico antes de enviá-lo.
+- Sem VS Code ou Cursor, «Abrir no editor externo» usa o programa padrão do Windows, que pode executar o arquivo. Só abra arquivo de confiança.
+- Apagar uma tarefa pode apagar entregas feitas em outra, se o terminal mudou de tarefa.
+- Pedido na fila de Limites se perde ao fechar o app.
+- Quando o app troca de conta por limite, o orquestrador pode ficar parado: escreva «continue».
+- No Codex 0.180.0, «Retomar» pode não achar a conversa.
+- No OpenCode, conversa começada não muda de modelo: abra um terminal novo.
+- «Retomar a conversa inteira» pode virar resumo na primeira resposta.
+- Alternar depressa entre Conversa e Terminal pode apagar o texto ou impedir o envio.
+- O texto antes de uma pergunta do Claude pode só aparecer depois da resposta.
+- Abrir um terminal pelo menu pode criar outra tarefa.
+- Raramente, um aviso a um terminal se perde, ou o texto fica espremido na grade de uma coluna.
+- Ctrl+C com uma lista na tela pode impedir a mensagem seguinte de chegar.
+
+---
+
 ## Versão 1.0.11 · 19/12/2026
 
 Relatos desta versão: [etiqueta «versão 1.0.11»](https://github.com/milson-rodrigues/harness-engineering-relatos/issues?q=label%3A%22vers%C3%A3o+1.0.11%22). Instaladores na [página da versão](https://github.com/milson-rodrigues/harness-engineering-relatos/releases/tag/v1.0.11).
